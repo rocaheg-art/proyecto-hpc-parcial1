@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import math
 
-DEFAULT_N = 5_000_000
+DEFAULT_N = 15_000_000
 DEFAULT_X_MIN = 1.0
 DEFAULT_X_MAX = 1000.0
 
